@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+PyJWT
+python-dotenv
+python-multipart
+pypdf
+python-docx
+pydantic
